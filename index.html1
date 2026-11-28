@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roya Gallery | Exclusive Art, Caricatures & Smart AI Logos</title>
+  <meta name="description" content="Exclusive digital art gallery, custom luxury caricatures, and smart futuristic logos for elite brands.">
+  <link rel="stylesheet" href="style.css">
+  <!-- فونت مدرن -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- هدر و ناوبری -->
+  <header class="navbar">
+    <div class="logo">ROYA <span>GALLERY</span></div>
+    <nav>
+      <button class="nav-btn active" data-filter="all">All Works</button>
+      <button class="nav-btn" data-filter="caricature">Caricatures</button>
+      <button class="nav-btn" data-filter="luxury-logo">Smart Logos</button>
+      <button class="nav-btn" data-filter="digital-art">Concept Art</button>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn-primary">Order Custom</a>
+    </div>
+  </header>
+
+  <!-- بخش معرفی اصلی (Hero Section) -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge">Exclusive & High-End Visuals</span>
+      <h1>Masterpieces of Caricature & Smart Identity</h1>
+      <p>Bespoke artwork, visionary caricatures, and intelligent logo concepts crafted for automotive enthusiasts, luxury brands, and forward-thinking collectors.</p>
+      <div class="hero-cta">
+        <a href="#gallery" class="btn-primary">Explore Collection</a>
+        <a href="#crypto-pay" class="btn-outline">Pay with Crypto / USD</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- بخش فیلتر و گالری آثار -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-title">
+      <h2>Curated Portfolio</h2>
+      <p>Select any piece to inspect details, licensing options, and purchase availability.</p>
+    </div>
+
+    <!-- گرید نمایش داینامیک آثار (توسط JavaScript پر می‌شود) -->
+    <div class="artwork-grid" id="artworkGrid"></div>
+  </section>
+
+  <!-- ویژگی‌های برجسته پلتفرم -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>💎 Ultra-High Resolution</h3>
+      <p>Vector, 8K render files, and RAW project assets ready for luxury merchandise or showroom print.</p>
+    </div>
+    <div class="feature-card">
+      <h3>⚡ Global Instant Settlement</h3>
+      <p>Seamless international checkout via USDT, ETH, BTC, or standard international invoices.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📜 Full Commercial Rights</h3>
+      <p>Smart IP licensing and transfer certificates included with custom commissioned work.</p>
+    </div>
+  </section>
+
+  <!-- پاپ‌آپ پیش‌نمایش و خرید (Modal) -->
+  <div id="artModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" id="modalClose">&times;</span>
+      <div class="modal-body">
+        <div class="modal-image-wrapper">
+          <img id="modalImg" src="" alt="Artwork Preview">
+        </div>
+        <div class="modal-info">
+          <span id="modalTag" class="tag">Category</span>
+          <h2 id="modalTitle">Artwork Title</h2>
+          <p id="modalDesc">Detailed description of the artwork, concept, and technique.</p>
+          <div class="price-box">
+            <span class="label">Price:</span>
+            <span id="modalPrice" class="price">$0.00 USD</span>
+          </div>
+          <div class="modal-actions">
+            <button class="btn-primary" id="buyCryptoBtn">Direct Purchase (Crypto / Card)</button>
+            <a href="#contact" class="btn-outline" id="inquireBtn">Request Commercial License</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ارتباط و سفارش اختصاصی -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <h2>Commission an Exclusive Piece</h2>
+      <p>Looking for a custom automotive concept, VIP caricature, or corporate identity?</p>
+      <p class="contact-email">Direct Inquiry: <strong>contact@royagallery.art</strong></p>
+      <p class="copyright">© 2026 ROYA GALLERY. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
