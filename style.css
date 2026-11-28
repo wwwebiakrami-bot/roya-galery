@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roya Gallery | Exclusive Art, Caricatures & Smart Logos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">ROYA <span>GALLERY</span></a>
+      <nav class="nav-links">
+        <button class="filter-tab active" data-category="all">All Works</button>
+        <button class="filter-tab" data-category="caricatures">Caricatures</button>
+        <button class="filter-tab" data-category="smart-logos">Smart Logos</button>
+        <button class="filter-tab" data-category="concept-art">Concept Art</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <span class="badge">CURATED DIGITAL COLLECTION</span>
+      <h1>Where Intelligence Meets High Art</h1>
+      <p>Exclusive artworks, sharp conceptual caricatures, and prestige AI-crafted emblems designed for discerning collectors and luxury brands worldwide.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Grid -->
+  <main class="gallery-wrapper">
+    <div class="art-grid" id="artworkGrid">
+      <!-- Generated dynamically by app.js -->
+    </div>
+  </main>
+
+  <!-- Features / Value Prop -->
+  <section class="features-section">
+    <div class="feature-box">
+      <h3>Global Licensing</h3>
+      <p>Exclusive worldwide usage rights and commercial license packages for enterprises.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Crypto & USD Ready</h3>
+      <p>Seamless acquisitions via USDT, ETH, BTC, or direct international wire transfer.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Bespoke Creations</h3>
+      <p>Custom commissions tailored to luxury brands, automotive identity, and private vision.</p>
+    </div>
+  </section>
+
+  <!-- Artwork Detail Modal -->
+  <div class="modal-overlay" id="artModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalClose">&times;</button>
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modalImg" src="" alt="Artwork">
+        </div>
+        <div class="modal-details">
+          <span class="modal-cat" id="modalCat">CATEGORY</span>
+          <h2 class="modal-title" id="modalTitle">Artwork Title</h2>
+          <p class="modal-desc" id="modalDesc">Detailed description of the artwork piece.</p>
+          <div class="modal-price" id="modalPrice">$000 USD</div>
+          <div class="modal-actions">
+            <a href="#" id="modalBuyLink" class="btn-primary">Acquire via Crypto / USD</a>
+            <a href="mailto:contact@royagallery.art" class="btn-secondary">Request Commercial License</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 ROYA GALLERY. All Rights Reserved. Curated for International Excellence.</p>
+    <p>Direct Inquiries: <a href="mailto:contact@royagallery.art">contact@royagallery.art</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
