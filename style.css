@@ -1,0 +1,7 @@
+body { font-family: Tahoma, sans-serif; text-align: center; background: #f9f9f9; color: #333; margin: 0; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-radius: 8px; }
+#cartBtn { background: #28a745; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; font-size: 16px; }
+#products { display: flex; justify-content: center; gap: 20px; margin-top: 30px; flex-wrap: wrap; }
+#cartModal { position: fixed; top: 25%; left: 50%; transform: translateX(-50%); width: 350px; background: white; border: 1px solid #ccc; padding: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); border-radius: 8px; text-align: right; }
+#closeCart { background: #dc3545; color: white; border: none; padding: 5px 15px; cursor: pointer; border-radius: 4px; margin-top: 10px; }
+code { background: #eee; padding: 3px 6px; border-radius: 4px; font-weight: bold; color: #d63384; }
