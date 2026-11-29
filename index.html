@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گالری رویا | Roya Gallery - آثار دیجیتال و لوگوهای هوشمند</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-crown"></i>
+                <div class="logo-text">
+                    <h1>گالری رویا</h1>
+                    <span>Roya Gallery</span>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#about">درباره ما</a>
+                <a href="#products">آثار هنری</a>
+                <a href="#contact">تماس با ما</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>سبد خرید</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش معرفی -->
+    <section class="hero" id="about">
+        <div class="container hero-content">
+            <h2>خلق هنر دیجیتال و لوگوهای هوشمند لوکس</h2>
+            <p>مرکز تخصصی آثار دیجیتال، کاریکاتورهای حرفه‌ای پرتره، و لوگوهای هوشمند مدرن ویژه شرکت‌های لوکس و خودروسازی با استاندارد جهانی و فروش ارزی.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">مشاهده آثار</a>
+                <a href="https://t.me/Ebi_one" target="_blank" class="btn btn-secondary">
+                    <i class="fa-brands fa-telegram"></i> ارتباط مستقیم با مدیر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- محصولات -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">آثار و محصولات ویژه</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- محصولات از طریق جاوااسکریپت بارگذاری می‌شوند -->
+            </div>
+        </div>
+    </section>
+
+    <!-- سبد خرید و پنجره پرداخت -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>سبد خرید شما</h3>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItemsList">
+                    <!-- اقلام سبد خرید -->
+                </div>
+                
+                <div class="cart-total">
+                    <span>مجموع قابل پرداخت:</span>
+                    <strong id="cartTotalPrice">USDT 0</strong>
+                </div>
+
+                <div class="crypto-payment-box">
+                    <h4>تکمیل خرید با تتر (USDT - TRC20)</h4>
+                    <p>لطفاً مبلغ را به آدرس زیر واریز کرده و کد تراکنش (TxID) را وارد نمایید:</p>
+                    
+                    <div class="wallet-field">
+                        <code id="walletAddressText">GAPGPTMASKTOKENi3racl8rmmX0X</code>
+                        <button class="btn btn-sm btn-secondary" id="copyWalletBtn">کپی آدرس</button>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txIdInput">کد پیگیری تراکنش (TxID) یا رسید پرداخت:</label>
+                        <input type="text" id="txIdInput" placeholder="مثال: a45b6c7d8e...">
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="checkoutBtn">
+                        ثبت نهایی سفارش و ارسال به مدیریت
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- فوتر -->
+    <footer class="footer" id="contact">
+        <div class="container footer-content">
+            <p>&copy; 2026 گالری رویا (Roya Gallery). تمامی حقوق محفوظ است.</p>
+            <div class="social-links">
+                <a href="https://t.me/Ebi_one" target="_blank"><i class="fa-brands fa-telegram"></i> @Ebi_one</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
